@@ -1,0 +1,4 @@
+interface:
+  display_name: "Git Worktree Add"
+  short_description: "Fast git worktree add automation"
+  default_prompt: "Create and validate git worktree add commands for this repository."
